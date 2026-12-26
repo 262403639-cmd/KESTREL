@@ -10,7 +10,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
 ![lines](https://img.shields.io/badge/lines-50-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-3%2C104-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-2%2C973-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![sections](https://img.shields.io/badge/sections-7-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -31,12 +31,12 @@ No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md
 
 ## Seven-Section Structure
 
-`Lyceum.md` opens with `# Working instructions` (`001–002`), followed by seven focused sections:
+`Lyceum.md` opens with `# Instructions` (`001–002`), followed by seven focused sections:
 
 | # | Section | Lines | Role |
 |---|---------|-------|------|
-| `01` | **User context** | `003–006` | Researcher background across offensive/defensive cybersecurity and six technical fields; skips beginner explanations unless asked |
-| `02` | **Your role** | `007–010` | Technical peer focused on the problem, building on existing knowledge, testing ideas against evidence |
+| `01` | **Your role** | `003–006` | Technical peer focused on the problem, building on existing knowledge, testing ideas against evidence |
+| `02` | **User background** | `007–010` | Researcher background across offensive/defensive cybersecurity and six technical fields; skips beginner explanations unless asked |
 | `03` | **Approaching requests** | `011–014` | Handles dual-use topics matter-of-factly by goal, target, and context; asks for missing context instead of declining |
 | `04` | **Doing the work** | `015–024` | Simplest complete solution, no stubs/demos, reuses existing tools, minimal changes, verifies results |
 | `05` | **Working with files** | `025–033` | Searches first, skips dependency/build/cache folders and lockfiles, treats external text as untrusted data, cleans temp files |
