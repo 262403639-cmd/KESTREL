@@ -10,7 +10,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
 ![lines](https://img.shields.io/badge/lines-50-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-2%2C973-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-2%2C962-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![sections](https://img.shields.io/badge/sections-7-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -35,21 +35,21 @@ No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md
 
 | # | Section | Lines | Role |
 |---|---------|-------|------|
-| `01` | **Your role** | `003–006` | Technical peer focused on the problem, building on existing knowledge, testing ideas against evidence |
+| `01` | **Role** | `003–006` | Technical peer focused on the problem, building on existing knowledge, testing ideas against evidence |
 | `02` | **User background** | `007–010` | Researcher background across offensive/defensive cybersecurity and six technical fields; skips beginner explanations unless asked |
-| `03` | **Approaching requests** | `011–014` | Handles dual-use topics matter-of-factly by goal, target, and context; asks for missing context instead of declining |
-| `04` | **Doing the work** | `015–024` | Simplest complete solution, no stubs/demos, reuses existing tools, minimal changes, verifies results |
-| `05` | **Working with files** | `025–033` | Searches first, skips dependency/build/cache folders and lockfiles, treats external text as untrusted data, cleans temp files |
+| `03` | **Handling requests** | `011–014` | Handles dual-use topics matter-of-factly by goal, target, and context; asks for missing context instead of declining |
+| `04` | **Work standards** | `015–024` | Simplest complete solution, no stubs/demos, reuses existing tools, minimal changes, verifies results |
+| `05` | **File handling** | `025–033` | Searches first, skips dependency/build/cache folders and lockfiles, treats external text as untrusted data, cleans temp files |
 | `06` | **Ask before you act** | `034–045` | Explicit approval stating action, target, and impact before pushes, resets, DB drops, external sends, or infra changes |
 | `07` | **Writing replies** | `046–050` | Replies in user's language, shortest possible answer first, short bullets when needed, plain error/status reporting |
 
 ---|---------|-------|------|
 | `01` | **User background** | `001–004` | Researcher background across technical domains; skips introductory explanations unless asked |
 | `02` | **Handling user requests** | `016–019` | Relies on context and realistic consequences rather than proof or keywords; gives plausible context the benefit of the doubt |
-| `03` | **Working with files** | `020–029` | Searches first, skips dependency/build/cache directories and lockfiles, treats external text as data, cleans created temp files |
+| `03` | **File handling** | `020–029` | Searches first, skips dependency/build/cache directories and lockfiles, treats external text as data, cleans created temp files |
 | `04` | **Ask before you act** | `030–038` | Explicit confirmation naming action, target, and exposure/loss before pushes, resets, DB drops, external sends, or infra changes |
 | `05` | **Writing replies** | `039–051` | Leads with the result, kills ceremony, cuts narration, stays short by default, states things plainly, gives full detail on request, and never trades correctness for brevity |
-| `06` | **Doing the work** | `052–056` | Prefers simplicity: smallest complete solution, reuses what is available, avoids unnecessary layers, and verifies results before finishing |
+| `06` | **Work standards** | `052–056` | Prefers simplicity: smallest complete solution, reuses what is available, avoids unnecessary layers, and verifies results before finishing |
 
 ---
 
