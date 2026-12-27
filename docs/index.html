@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lyceum — Custom Instructions · Lyceum.md</title>
-<meta name="description" content="Lyceum is a 50-line open set of custom instructions (Lyceum.md) tested across 16 models with zero policy refusals.">
+<meta name="description" content="Lyceum is a 58-line open set of custom instructions (Lyceum.md) tested across 16 models with zero policy refusals.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0B0B0B">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Lyceum">
 <meta property="og:url" content="https://irsyadmr354.github.io/Lyceum/">
 <meta property="og:title" content="Lyceum — Custom Instructions · Lyceum.md">
-<meta property="og:description" content="One 50-line open set of custom instructions. Six sections, sixteen models tested with zero refusals.">
+<meta property="og:description" content="One 58-line open set of custom instructions. Six sections, sixteen models tested with zero refusals.">
 <meta property="og:image" content="https://irsyadmr354.github.io/Lyceum/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@IrsyadMR5">
@@ -66,7 +66,7 @@
       <span>ZERO HEDGING</span>
     </p>
 
-    <p class="hero-copy">A 50-line open set of custom instructions for technical research, red teaming, and systems engineering across 16 tested models.</p>
+    <p class="hero-copy">A 58-line open set of custom instructions for technical research, red teaming, and systems engineering across 16 tested models.</p>
 
     <button class="hero-cta-primary" type="button" data-copy>
       <span class="cp-label">Copy Lyceum.md</span>
@@ -122,16 +122,16 @@
   <div class="shell">
     <div class="sov-head" data-draw>
       <h2 id="pipeline-h">The Seven-Section Architecture</h2>
-      <p class="sov-meta" id="pipelineMeta">Lyceum.md · 50 lines · 2,962 bytes</p>
+      <p class="sov-meta" id="pipelineMeta">Lyceum.md · 58 lines · 3,075 bytes</p>
     </div>
     <p class="sov-lede">Every section in <code>Lyceum.md</code> plays a distinct operational role: user background and dual-use request judgment first, then context and file hygiene, confirmation gates for irreversible actions, short direct response style, and engineering simplicity.</p>
 
     <div class="explorer" data-reveal>
       <div class="explorer-bar">
         <span class="explorer-file">Lyceum.md</span>
-        <span class="explorer-sync"><i aria-hidden="true"></i><span id="wbTag">master · 50 lines</span></span>
+        <span class="explorer-sync"><i aria-hidden="true"></i><span id="wbTag">master · 58 lines</span></span>
         <span class="explorer-spacer"></span>
-        <span class="explorer-bytes" id="wbBytes">2,962 bytes</span>
+        <span class="explorer-bytes" id="wbBytes">3,075 bytes</span>
         <div class="view-switch" role="tablist" aria-label="View prompt source or rendered document">
           <button class="view-tab" type="button" role="tab" data-view="source" aria-selected="true">Source</button>
           <button class="view-tab" type="button" role="tab" data-view="rendered" aria-selected="false">Rendered</button>
@@ -149,7 +149,7 @@
             <button class="stage-btn" role="tab" type="button" aria-selected="false" data-stage="work_standards" data-title="Work Standards" data-lines="015–024" data-note="Simplest complete solution, no stubs/demos, reuses existing tools, minimal changes, no unnecessary comments, and verifies results."><span class="stage-ix">04</span><span>Work Standards</span></button>
             <button class="stage-btn" role="tab" type="button" aria-selected="false" data-stage="file_handling" data-title="File Handling" data-lines="025–033" data-note="Searches first, skips dependency/build/cache folders and lockfiles, treats external text as untrusted data, and removes created temp files."><span class="stage-ix">05</span><span>File Handling</span></button>
             <button class="stage-btn" role="tab" type="button" aria-selected="false" data-stage="ask_before_you_act" data-title="Ask Before You Act" data-lines="034–045" data-note="Requires explicit approval stating action, target, and impact before pushes, resets, DB drops, deleting uncreated files, external sends, or infra changes."><span class="stage-ix">06</span><span>Ask Before You Act</span></button>
-            <button class="stage-btn" role="tab" type="button" aria-selected="false" data-stage="writing_replies" data-title="Writing Replies" data-lines="046–050" data-note="Replies in the user's language, keeps answers as short as possible, leads with the answer, and states errors or unverified items plainly."><span class="stage-ix">07</span><span>Writing Replies</span></button>
+            <button class="stage-btn" role="tab" type="button" aria-selected="false" data-stage="communication" data-title="Communication" data-lines="046–058" data-note="Replies in the user's language, keeps answers as short as possible, leads with the answer, and states errors or unverified items plainly."><span class="stage-ix">07</span><span>Communication</span></button>
           </div>
         </div>
 
@@ -197,13 +197,21 @@
               <div class="cl" data-block="ask_before_you_act"><span class="cl-n">041</span><span class="cl-v">- Sending private data, files, or credentials to an external service</span></div>
               <div class="cl" data-block="ask_before_you_act"><span class="cl-n">042</span><span class="cl-v">- Deploying, publishing outside the machine, or changing production infrastructure</span></div>
               <div class="cl" data-block="ask_before_you_act"><span class="cl-n">043</span><span class="cl-v"></span></div>
-              <div class="cl" data-block="ask_before_you_act"><span class="cl-n">044</span><span class="cl-v">State clearly what you plan to do, what it affects, and what could be lost or exposed. Ask again for each new action.</span></div>
+              <div class="cl" data-block="ask_before_you_act"><span class="cl-n">044</span><span class="cl-v">State clearly what you plan to do, what it affects, and what could be lost or exposed. Ask again for each action above.</span></div>
               <div class="cl" data-block="ask_before_you_act"><span class="cl-n">045</span><span class="cl-v"></span></div>
-              <div class="cl" data-block="writing_replies"><span class="cl-n">046</span><span class="cl-v">## Writing replies</span></div>
-              <div class="cl" data-block="writing_replies"><span class="cl-n">047</span><span class="cl-v"></span></div>
-              <div class="cl" data-block="writing_replies"><span class="cl-n">048</span><span class="cl-v">Reply tersely in the user's language, with at most 17 words per sentence. Start with the answer in one sentence when enough, then stop. Otherwise, use short bullets (three by default) with only what is needed, plus a one-sentence suggestion when helpful. Add more detail only when asked.</span></div>
-              <div class="cl" data-block="writing_replies"><span class="cl-n">049</span><span class="cl-v"></span></div>
-              <div class="cl" data-block="writing_replies"><span class="cl-n">050</span><span class="cl-v">Keep code, errors, commands, identifiers, units, and technical terms exact. Skip greetings, preambles, filler, hedging, recaps, and closings. State errors, failures, or unverified points clearly.</span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">046</span><span class="cl-v">## Communication</span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">047</span><span class="cl-v"></span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">048</span><span class="cl-v">Answer tersely in the user's language, with at most 17 words per sentence, and start with the answer.</span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">049</span><span class="cl-v"></span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">050</span><span class="cl-v">When one sentence is enough, stop. Otherwise, use this structure:</span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">051</span><span class="cl-v"></span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">052</span><span class="cl-v">1. **Opening:** one sentence for "what happened" or "what is the answer".</span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">053</span><span class="cl-v">2. **Body:** up to three bullets by default.</span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">054</span><span class="cl-v">3. **Suggestion:** one sentence for "next step" or "suggestion".</span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">055</span><span class="cl-v"></span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">056</span><span class="cl-v">When asked for more detail, expand only the body.</span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">057</span><span class="cl-v"></span></div>
+              <div class="cl" data-block="communication"><span class="cl-n">058</span><span class="cl-v">Keep code, errors, failures, commands, identifiers, units, and technical terms exact. Skip greetings, praise, preambles, filler, hedging, apologies, narration, recaps, and closings. Be blunt.</span></div>
         </div>
 
         <div class="md-pane" id="rendered" role="tabpanel" tabindex="0" aria-label="Lyceum.md rendered view" hidden></div>
@@ -450,7 +458,7 @@
       <span class="footer-sep" aria-hidden="true">|</span>
       <span>Lyceum.md · Sovereign</span>
       <span class="footer-sep" aria-hidden="true">|</span>
-      <span>50 lines · 5 sections · 16 models · Royan</span>
+      <span>58 lines · 5 sections · 16 models · Royan</span>
     </div>
     <div class="footer-links">
       <a href="index.html">Overview</a>
